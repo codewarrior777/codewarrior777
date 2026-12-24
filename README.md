@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Gustavo Ramos
 
-### 🛡️ AI Security Engineer | Builder & Founder
+### 🛡️ AI Engineer Student | Builder & Founder
 
 I specialize in securing Large Language Models (LLMs) and building automated defense & offense tools for AI. I am a senior at John Jay College (CUNY), finishing my Bachelor's in Computer Science and Information Security, with an Associate's in Mathematics and Science from LaGuardia Community College.
 
