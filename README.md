@@ -8,7 +8,7 @@ I specialize in securing Large Language Models (LLMs) and building automated def
 - 🌱 **I’m currently learning:** Advanced LLM Guardrails, NIST AI RMF, and Red Teaming techniques.
 - 👯 **I’m looking to collaborate on:** Open-source AI Security tools and Bug Bounty programs for LLMs.
 - 💬 **Ask me about:** Prompt Injection, OWASP LLM Top 10, and how to break (and fix) AI chatbots.
-- 📫 **How to reach me:https://www.linkedin.com/in/gustavo-g-ramos/
+- 📫 **How to reach me:  https://www.linkedin.com/in/gustavo-g-ramos/
 - ⚡ **Fun fact:** I don't just build the firewall; I build the tool to break it. 🐍
 
 ---
